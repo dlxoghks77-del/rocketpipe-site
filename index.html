@@ -10,24 +10,20 @@
   <meta name="keywords" content="로켓설비, 상하수도배관설비, 파주 누수탐지, 일산 누수탐지, 김포 누수탐지, 파주 배관수리, 경기북부 배관설비, 하수구 막힘, 변기 막힘, 싱크대 막힘, 동파 해빙, 욕실자재 교체">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://rocketpipe.co.kr/">
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="apple-touch-icon" href="/logo.png">
 
+  <meta name="naver-site-verification" content="439c0afb1bbb3021d7ef9ee082090bf61915ccef" />
+  <!-- 구글 서치콘솔 소유확인 메타태그를 아래에 붙여 넣으세요 -->
 
-  <!-- <meta name="naver-site-verification" content="네이버_서치어드바이저_확인코드"> -->
-  <!-- <meta name="google-site-verification" content="구글_서치콘솔_확인코드"> -->
-
-  <!-- Open Graph (카카오톡·네이버·SNS 공유 미리보기) -->
   <meta property="og:title" content="로켓설비 | 상하수도배관설비 (파주·일산·김포·경기북부)">
   <meta property="og:description" content="누수탐지, 상하수도 배관설비 및 교체, 배관 수리, 하수구·변기·싱크대 막힘, 동파 해빙, 욕실자재 교체. 대표번호 1688-1622 / 직통 010-2393-2234">
   <meta property="og:url" content="https://rocketpipe.co.kr/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="로켓설비">
-  <!-- [선택사항] 대표 공유 이미지(1200x630px 권장)를 준비한 뒤 아래 주석을 해제하세요. -->
-  <!-- <meta property="og:image" content="https://rocketpipe.co.kr/images/og-image.jpg"> -->
+  <meta property="og:image" content="https://rocketpipe.co.kr/logo.png">
 
-  <!-- JSON-LD 구조화 데이터 (네이버·구글·AI 검색 최적화) -->
-  <!-- 참고: 상세주소(address), 영업시간(openingHours), 사업자등록번호(taxID)는
-       확정된 실제 정보를 README.md 안내에 따라 추가해 주세요. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,7 +35,12 @@
         "alternateName": "로켓설비 (상하수도배관설비)",
         "description": "경기도 파주, 일산(고양), 김포를 비롯한 경기북부 지역에서 누수탐지, 상하수도 배관설비 및 교체, 배관 수리, 하수구·변기·싱크대 막힘, 동파 해빙, 욕실자재 교체를 수행하는 상하수도배관설비 업체입니다.",
         "url": "https://rocketpipe.co.kr/",
+        "logo": "https://rocketpipe.co.kr/logo.png",
+        "image": "https://rocketpipe.co.kr/logo.png",
         "telephone": "+82-1688-1622",
+        "sameAs": [
+          "https://blog.naver.com/lthblog"
+        ],
         "contactPoint": [
           {
             "@type": "ContactPoint",
@@ -258,18 +259,27 @@
       font-weight: 800;
       font-size: 1.2rem;
       letter-spacing: -0.02em;
+      flex-shrink: 0;
     }
 
-    .brand-mark {
-      width: 36px;
-      height: 36px;
+    .brand-logo-box {
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
-      background: linear-gradient(135deg, var(--navy), var(--blue));
-      color: #ffffff;
+      background-color: #ffffff;
+      border: 1px solid var(--border);
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      padding: 3px;
       flex-shrink: 0;
+    }
+
+    .brand-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
     }
 
     .brand-sub {
@@ -283,7 +293,7 @@
     .header-nav {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 20px;
       font-size: 0.95rem;
       font-weight: 600;
       color: var(--navy-mid);
@@ -304,6 +314,7 @@
       font-size: 0.92rem;
       font-weight: 700;
       transition: background-color 0.2s ease;
+      flex-shrink: 0;
     }
 
     .header-call:hover {
@@ -384,7 +395,7 @@
       border-radius: 12px;
       font-size: 1rem;
       font-weight: 700;
-      transition: transform 0.15s ease, background-color 0.2s ease;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
     }
 
     .btn:active {
@@ -409,6 +420,20 @@
 
     .btn-outline:hover {
       background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-light {
+      background-color: var(--surface);
+      color: var(--navy);
+      border: 1.5px solid var(--blue-border);
+      box-shadow: none;
+      padding: 12px 22px;
+      font-size: 0.95rem;
+    }
+
+    .btn-light:hover {
+      background-color: var(--blue-soft);
+      border-color: var(--blue);
     }
 
     .hero-meta {
@@ -441,6 +466,19 @@
     .section-head {
       max-width: 680px;
       margin-bottom: 36px;
+    }
+
+    .section-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .section-head-row .section-head {
+      margin-bottom: 0;
     }
 
     .section-eyebrow {
@@ -509,6 +547,123 @@
       margin: 0;
       font-size: 0.94rem;
       color: var(--text-body);
+    }
+
+    /* 최근 시공사례 (네이버 블로그 연동) */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .blog-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(11, 37, 69, 0.03);
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .blog-card:hover {
+      border-color: var(--blue-border);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .blog-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .blog-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .blog-thumb-fallback {
+      width: 56px;
+      height: 56px;
+      opacity: 0.85;
+    }
+
+    .blog-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .blog-date {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+
+    .blog-title {
+      margin: 0 0 8px;
+      font-size: 1.04rem;
+      line-height: 1.4;
+      color: var(--navy);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .blog-desc {
+      margin: 0 0 14px;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+    }
+
+    .blog-more {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy-mid);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .blog-card:hover .blog-more {
+      color: var(--blue);
+    }
+
+    .blog-status {
+      grid-column: 1 / -1;
+      background-color: var(--surface);
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    .blog-status p {
+      margin: 0 0 16px;
+    }
+
+    .blog-footer-cta {
+      margin-top: 24px;
+      text-align: center;
     }
 
     /* 출장 지역 */
@@ -618,29 +773,6 @@
       color: var(--text-body);
     }
 
-    /* 현장 사진 안내 자리 (향후 실제 사진 추가용) */
-    .photo-placeholder {
-      margin-top: 28px;
-      background-color: var(--bg);
-      border: 1.5px dashed #cbd5e1;
-      border-radius: var(--radius);
-      padding: 26px 24px;
-      text-align: center;
-    }
-
-    .photo-placeholder strong {
-      display: block;
-      color: var(--navy);
-      font-size: 1rem;
-      margin-bottom: 6px;
-    }
-
-    .photo-placeholder p {
-      margin: 0;
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
     /* FAQ */
     .faq-list {
       display: flex;
@@ -686,11 +818,10 @@
     }
 
     .faq-answer {
-      padding: 0 22px 20px;
+      padding: 14px 22px 20px;
       font-size: 0.95rem;
       color: var(--text-body);
       border-top: 1px solid #f1f5f9;
-      padding-top: 14px;
     }
 
     /* 하단 문의 배너 */
@@ -771,7 +902,8 @@
 
     /* 반응형 */
     @media (max-width: 960px) {
-      .service-grid {
+      .service-grid,
+      .blog-grid {
         grid-template-columns: repeat(2, 1fr);
       }
 
@@ -802,6 +934,7 @@
       }
 
       .service-grid,
+      .blog-grid,
       .steps-grid {
         grid-template-columns: 1fr;
       }
@@ -873,10 +1006,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="로켓설비 홈">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2c-1 4-5 7-5 11a5 5 0 0 0 10 0c0-4-4-7-5-11z"/>
-          </svg>
+        <span class="brand-logo-box">
+          <img src="/logo.png" alt="로켓설비 로고" width="34" height="34">
         </span>
         <span>
           로켓설비
@@ -886,6 +1017,7 @@
 
       <nav class="header-nav" aria-label="주요 메뉴">
         <a href="#services">주력 서비스</a>
+        <a href="#blog">최근 시공사례</a>
         <a href="#area">출장 지역</a>
         <a href="#process">출장 절차</a>
         <a href="#faq">자주 묻는 질문</a>
@@ -926,8 +1058,7 @@
         <div class="hero-meta">
           <span>상호: 로켓설비 (상하수도배관설비)</span>
           <span>출장지역: 파주·일산(고양)·김포 및 경기북부</span>
-          <!-- [입력 예정] 영업시간이 정해지면 아래 주석을 풀어 표시하세요. -->
-          <!-- <span>영업시간: 연중무휴 00:00 ~ 00:00</span> -->
+          <!-- 영업시간 확정 시 이 줄 아래에 span을 추가하세요 -->
         </div>
       </div>
     </section>
@@ -1002,28 +1133,44 @@
             <p>수전, 샤워기, 세면대·양변기 부속 등 노후·고장 욕실자재 점검 및 교체 작업을 진행합니다.</p>
           </article>
         </div>
+      </div>
+    </section>
 
-        <!-- =================================================================
-             [실제 작업 사진 / 전후 사진 추가 영역]
-             실제 현장 사진이 준비되면 아래 주석을 참고해 images/ 폴더에 사진을 올리고
-             카드 섹션을 활성화하세요. (가짜 사진·타 업체 사진 사용 금지)
-             ================================================================= -->
-        <!--
-        <div style="margin-top: 40px;">
-          <h3 style="color: #0b2545; margin-bottom: 14px;">현장 작업 사진</h3>
-          <div class="service-grid">
-            <figure style="margin:0; background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden;">
-              <img src="images/work-01.jpg" alt="파주 현장 누수탐지 작업" style="width:100%; height:220px; object-fit:cover; display:block;" loading="lazy">
-              <figcaption style="padding:12px 14px; font-size:0.9rem; color:#334155;">실제 작업 설명을 입력하세요</figcaption>
-            </figure>
+    <!-- 최근 시공사례 (네이버 블로그 작업글 연동) -->
+    <section id="blog" class="section-alt" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <span class="section-eyebrow">WORK LOG</span>
+            <h2 id="blog-title">최근 시공사례 (블로그 작업글)</h2>
+            <p>로켓설비 공식 네이버 블로그에 올라온 최신 현장 작업 기록을 자동으로 불러옵니다.</p>
+          </div>
+          <a href="https://blog.naver.com/lthblog" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+            네이버 블로그 전체 보기 &rarr;
+          </a>
+        </div>
+
+        <div id="blog-grid" class="blog-grid" aria-live="polite">
+          <div class="blog-status">
+            <p>최근 블로그 작업글을 불러오는 중입니다.</p>
+            <a href="https://blog.naver.com/lthblog" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+              네이버 블로그 바로가기
+            </a>
           </div>
         </div>
-        -->
+
+        <noscript>
+          <div class="blog-footer-cta">
+            <a href="https://blog.naver.com/lthblog" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+              로켓설비 네이버 블로그 바로가기
+            </a>
+          </div>
+        </noscript>
       </div>
     </section>
 
     <!-- 출장 지역 -->
-    <section id="area" class="section-alt" aria-labelledby="area-title">
+    <section id="area" aria-labelledby="area-title">
       <div class="container">
         <div class="area-box">
           <div>
@@ -1057,7 +1204,7 @@
     </section>
 
     <!-- 출장 절차 -->
-    <section id="process" aria-labelledby="process-title">
+    <section id="process" class="section-alt" aria-labelledby="process-title">
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow">PROCESS</span>
@@ -1087,16 +1234,11 @@
             <p>협의된 작업을 진행한 뒤 누수·통수·작동 상태를 함께 확인하고 마무리합니다.</p>
           </li>
         </ol>
-
-        <div class="photo-placeholder" role="note">
-          <strong>현장 사진 안내</strong>
-          <p>실제 작업 전후 사진은 추후 등록 예정입니다. 확인되지 않은 시공사례나 후기는 게시하지 않습니다.</p>
-        </div>
       </div>
     </section>
 
     <!-- 자주 묻는 질문 -->
-    <section id="faq" class="section-alt" aria-labelledby="faq-title">
+    <section id="faq" aria-labelledby="faq-title">
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow">FAQ</span>
@@ -1169,21 +1311,13 @@
           <p>대표번호: <a href="tel:1688-1622">1688-1622</a> | 직통/휴대전화: <a href="tel:010-2393-2234">010-2393-2234</a></p>
           <p>주요 출장지역: 경기도 파주, 일산(고양), 김포를 비롯한 경기북부 지역</p>
           <p>주력 서비스: 누수탐지, 상하수도 배관설비 및 교체, 배관 수리, 하수구·변기·싱크대 막힘, 동파 해빙, 욕실자재 교체</p>
-
-          <!-- =================================================================
-               [사업자 정보 입력 위치]
-               확정된 실제 정보를 입력할 때 아래 주석을 풀고 내용을 채워 넣으세요.
-               (임의의 사업자번호·주소·대표자명을 넣지 않도록 주의하세요.)
-               ================================================================= -->
-          <!-- <p>사업자등록번호: 000-00-00000</p> -->
-          <!-- <p>대표자: 홍길동</p> -->
-          <!-- <p>사업장 주소: 경기도 파주시 ○○로 ○○</p> -->
-          <!-- <p>영업시간: 평일 00:00 ~ 00:00 / 주말·공휴일 안내</p> -->
+          <!-- 사업자등록번호, 대표자명, 사업장 주소, 영업시간은 확정 후 아래에 추가하세요 -->
         </div>
 
         <div class="footer-info">
           <p>공식 홈페이지: <a href="https://rocketpipe.co.kr/">https://rocketpipe.co.kr</a></p>
-          <p><a href="#services">주력 서비스</a> · <a href="#area">출장 지역</a> · <a href="#process">출장 절차</a> · <a href="#faq">자주 묻는 질문</a></p>
+          <p>공식 블로그: <a href="https://blog.naver.com/lthblog" target="_blank" rel="noopener noreferrer">blog.naver.com/lthblog</a></p>
+          <p><a href="#services">주력 서비스</a> · <a href="#blog">최근 시공사례</a> · <a href="#area">출장 지역</a> · <a href="#process">출장 절차</a> · <a href="#faq">자주 묻는 질문</a></p>
         </div>
       </div>
 
@@ -1204,6 +1338,118 @@
       <span class="call-num">010-2393-2234</span>
     </a>
   </nav>
+
+  <script>
+    (function () {
+      const grid = document.getElementById("blog-grid");
+      const BLOG_URL = "https://blog.naver.com/lthblog";
+      if (!grid) return;
+
+      function renderFallback(message) {
+        grid.innerHTML = "";
+        const box = document.createElement("div");
+        box.className = "blog-status";
+
+        const p = document.createElement("p");
+        p.textContent = message;
+
+        const a = document.createElement("a");
+        a.href = BLOG_URL;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.className = "btn btn-light";
+        a.textContent = "네이버 블로그에서 작업글 보기";
+
+        box.appendChild(p);
+        box.appendChild(a);
+        grid.appendChild(box);
+      }
+
+      function createCard(item) {
+        const card = document.createElement("a");
+        card.className = "blog-card";
+        card.href = item.link || BLOG_URL;
+        card.target = "_blank";
+        card.rel = "noopener noreferrer";
+
+        const thumb = document.createElement("div");
+        thumb.className = "blog-thumb";
+
+        if (item.thumbnail && /^https?:\/\//i.test(item.thumbnail)) {
+          const img = document.createElement("img");
+          img.src = item.thumbnail;
+          img.alt = item.title || "로켓설비 블로그 작업글";
+          img.loading = "lazy";
+          img.referrerPolicy = "no-referrer";
+          img.addEventListener("error", function () {
+            thumb.innerHTML = "";
+            const fallbackImg = document.createElement("img");
+            fallbackImg.src = "/logo.png";
+            fallbackImg.alt = "로켓설비";
+            fallbackImg.className = "blog-thumb-fallback";
+            thumb.appendChild(fallbackImg);
+          });
+          thumb.appendChild(img);
+        } else {
+          const fallbackImg = document.createElement("img");
+          fallbackImg.src = "/logo.png";
+          fallbackImg.alt = "로켓설비";
+          fallbackImg.className = "blog-thumb-fallback";
+          thumb.appendChild(fallbackImg);
+        }
+
+        const body = document.createElement("div");
+        body.className = "blog-body";
+
+        if (item.date) {
+          const dateEl = document.createElement("div");
+          dateEl.className = "blog-date";
+          dateEl.textContent = item.date;
+          body.appendChild(dateEl);
+        }
+
+        const titleEl = document.createElement("h3");
+        titleEl.className = "blog-title";
+        titleEl.textContent = item.title || "블로그 작업글";
+        body.appendChild(titleEl);
+
+        if (item.description) {
+          const descEl = document.createElement("p");
+          descEl.className = "blog-desc";
+          descEl.textContent = item.description;
+          body.appendChild(descEl);
+        }
+
+        const moreEl = document.createElement("span");
+        moreEl.className = "blog-more";
+        moreEl.textContent = "블로그 원문 보기 →";
+        body.appendChild(moreEl);
+
+        card.appendChild(thumb);
+        card.appendChild(body);
+        return card;
+      }
+
+      fetch("/api/blog")
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          if (!data || !Array.isArray(data.items) || data.items.length === 0) {
+            renderFallback("아직 표시할 최신 작업글이 없거나 불러올 수 없습니다.");
+            return;
+          }
+          grid.innerHTML = "";
+          data.items.slice(0, 6).forEach(function (item) {
+            grid.appendChild(createCard(item));
+          });
+        })
+        .catch(function () {
+          renderFallback("블로그 작업글을 불러오지 못했습니다. 아래 버튼으로 바로 확인하실 수 있습니다.");
+        });
+    })();
+  </script>
 
 </body>
 </html>
